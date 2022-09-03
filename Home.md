@@ -16,5 +16,5 @@ Welcome to the unique-auction wiki!
 
 
 ## API Guide    
-API 가이드 문서 
+API 가이드 문서    
 [API Guide 바로가기](https://github.com/f-lab-edu/unique-auction/wiki/04.-API-Guide)
