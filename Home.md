@@ -1,8 +1,16 @@
 Welcome to the unique-auction wiki!
 
-## Contents
+## Team convention
+[Team convention 바로가기](https://github.com/f-lab-edu/unique-auction/wiki/01.-Team-Convention)   
 
-[01. Team convention](https://github.com/f-lab-edu/unique-auction/wiki/01.-Team-Convention)    
-[02. Use case](https://github.com/f-lab-edu/unique-auction/wiki/02.-Use-Case)   
-[03. Structure](https://github.com/f-lab-edu/unique-auction/wiki/03.-Structure)    
-[04. API Guide](https://github.com/f-lab-edu/unique-auction/wiki/04.-API-Guide)
+
+## Use case
+[Use case 바로가기](https://github.com/f-lab-edu/unique-auction/wiki/02.-Use-Case)   
+
+
+## Structure
+[Structure 바로가기](https://github.com/f-lab-edu/unique-auction/wiki/03.-Structure) 
+
+
+## API Guide    
+[API Guide 바로가기](https://github.com/f-lab-edu/unique-auction/wiki/04.-API-Guide)
