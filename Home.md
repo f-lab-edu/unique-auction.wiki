@@ -11,7 +11,7 @@ Welcome to the unique-auction wiki!
 
 
 ## Structure
-프로젝트 패키지 구조  
+Unique Auction의 패키지 구조  
 [Structure 바로가기](https://github.com/f-lab-edu/unique-auction/wiki/03.-Structure) 
 
 
