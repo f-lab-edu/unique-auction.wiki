@@ -20,6 +20,6 @@ API 가이드 문서
 [API Guide 바로가기](https://github.com/f-lab-edu/unique-auction/wiki/04.-API-Guide)
 
 
-## 05. UI 프로토타입
+## 05. UI Prototype
 UI 프로토타입 카카오 오븐    
 [카카오 오븐 링크](https://ovenapp.io/project/rhOt2gGKUfVAahjHVQCyQMFDPGJ5ke8i#eW8W2)
